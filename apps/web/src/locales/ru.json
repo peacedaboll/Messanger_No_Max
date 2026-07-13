@@ -1,0 +1,58 @@
+{
+  "app": {
+    "name": "Мессенджер"
+  },
+  "auth": {
+    "loginTitle": "Войдите, чтобы продолжить",
+    "registerTitle": "Создайте аккаунт",
+    "email": "Электронная почта",
+    "password": "Пароль",
+    "username": "Имя пользователя",
+    "confirmPassword": "Подтвердите пароль",
+    "signIn": "Войти",
+    "signUp": "Регистрация",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?",
+    "passwordsNoMatch": "Пароли не совпадают",
+    "loginFailed": "Ошибка входа. Проверьте данные.",
+    "registerFailed": "Ошибка регистрации. Попробуйте снова."
+  },
+  "chat": {
+    "selectChat": "Выберите чат",
+    "selectChatHint": "Выберите разговор, чтобы начать общение",
+    "typeMessage": "Введите сообщение...",
+    "noMessages": "Пока нет сообщений. Начните разговор!",
+    "noChats": "Пока нет чатов",
+    "noChatsHint": "Нажмите +, чтобы начать новый разговор",
+    "newChat": "Новый чат",
+    "searchPlaceholder": "Поиск по имени или почте...",
+    "searching": "Поиск...",
+    "noUsersFound": "Пользователи не найдены",
+    "online": "В сети",
+    "offline": "Не в сети",
+    "edited": "(ред.)",
+    "send": "Отправить",
+    "attachFile": "Прикрепить файл",
+    "voiceMessage": "Голосовое сообщение",
+    "stopRecording": "Отправить",
+    "cancel": "Отмена"
+  },
+  "settings": {
+    "title": "Настройки",
+    "theme": "Тема",
+    "darkMode": "Тёмная тема",
+    "lightMode": "Светлая тема",
+    "language": "Язык",
+    "notifications": "Уведомления",
+    "back": "Назад"
+  },
+  "notifications": {
+    "title": "Уведомления",
+    "desktop": "Desktop-уведомления",
+    "desktopDesc": "Показывать уведомления о новых сообщениях",
+    "sound": "Звук",
+    "soundDesc": "Воспроизводить звук для новых сообщений",
+    "enable": "Включить",
+    "testSound": "Тест звука"
+  }
+}

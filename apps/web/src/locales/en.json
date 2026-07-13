@@ -1,0 +1,58 @@
+{
+  "app": {
+    "name": "Messenger"
+  },
+  "auth": {
+    "loginTitle": "Sign in to continue",
+    "registerTitle": "Create an account",
+    "email": "Email",
+    "password": "Password",
+    "username": "Username",
+    "confirmPassword": "Confirm password",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "passwordsNoMatch": "Passwords do not match",
+    "loginFailed": "Login failed. Check your credentials.",
+    "registerFailed": "Registration failed. Try again."
+  },
+  "chat": {
+    "selectChat": "Select a chat",
+    "selectChatHint": "Choose a conversation to start messaging",
+    "typeMessage": "Type a message...",
+    "noMessages": "No messages yet. Start the conversation!",
+    "noChats": "No chats yet",
+    "noChatsHint": "Click + to start a new conversation",
+    "newChat": "New Chat",
+    "searchPlaceholder": "Search by username or email...",
+    "searching": "Searching...",
+    "noUsersFound": "No users found",
+    "online": "Online",
+    "offline": "Offline",
+    "edited": "(edited)",
+    "send": "Send",
+    "attachFile": "Attach file",
+    "voiceMessage": "Voice message",
+    "stopRecording": "Send",
+    "cancel": "Cancel"
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": "Theme",
+    "darkMode": "Dark mode",
+    "lightMode": "Light mode",
+    "language": "Language",
+    "notifications": "Notifications",
+    "back": "Back"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "desktop": "Desktop notifications",
+    "desktopDesc": "Show system notifications for new messages",
+    "sound": "Sound",
+    "soundDesc": "Play sound for new messages",
+    "enable": "Enable",
+    "testSound": "Test sound"
+  }
+}

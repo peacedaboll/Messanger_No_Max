@@ -1,0 +1,110 @@
+• turbo 2.10.4
+
+   • Packages in scope: server, web
+   • Running dev in 2 packages
+   • Remote caching disabled
+
+server:dev: cache bypass, force executing dc3ca5ac20796ab2
+web:dev: cache bypass, force executing ce796aa98b1273e0
+server:dev: 
+server:dev: > server@1.0.0 dev
+server:dev: > nest start --watch
+server:dev: 
+web:dev: 
+web:dev: > web@1.0.0 dev
+web:dev: > vite
+web:dev: 
+web:dev: 
+web:dev:   [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m549[22m[2m[0m ms[22m
+web:dev: 
+web:dev:   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+web:dev: [2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+web:dev: [2m11:38:40[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+web:dev: AggregateError [ECONNREFUSED]: 
+web:dev:     at internalConnectMultiple (node:net:1194:18)
+web:dev:     at afterConnectMultiple (node:net:1784:7)
+server:dev: [2J[3J[H[[90m11:38:41[0m] Starting compilation in watch mode...
+server:dev: 
+web:dev: [2m11:38:45[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+web:dev: AggregateError [ECONNREFUSED]: 
+web:dev:     at internalConnectMultiple (node:net:1194:18)
+web:dev:     at afterConnectMultiple (node:net:1784:7)
+server:dev: [[90m11:38:46[0m] Found 0 errors. Watching for file changes.
+server:dev: 
+server:dev: (node:10448) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+server:dev: (Use `node --trace-deprecation ...` to show where the warning was created)
+web:dev: [2m11:38:46[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+web:dev: AggregateError [ECONNREFUSED]: 
+web:dev:     at internalConnectMultiple (node:net:1194:18)
+web:dev:     at afterConnectMultiple (node:net:1784:7)
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +19ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +6ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mThrottlerModule dependencies initialized[39m[38;5;3m +2ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +1ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +2ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mChatsModule dependencies initialized[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMessagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mGatewayModule dependencies initialized[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mChatGateway subscribed to the "chat:join" message[39m[38;5;3m +124ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mChatGateway subscribed to the "chat:leave" message[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mChatGateway subscribed to the "message:send" message[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mChatGateway subscribed to the "message:edit" message[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mChatGateway subscribed to the "message:delete" message[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mChatGateway subscribed to the "typing:start" message[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[WebSocketsController] [39m[32mChatGateway subscribed to the "typing:stop" message[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +1ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +2ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/me, GET} route[39m[38;5;3m +1ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/search, GET} route[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/:id, GET} route[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mChatsController {/api/chats}:[39m[38;5;3m +1ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/chats, POST} route[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/chats, GET} route[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/chats/:id, GET} route[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/chats/:id/members, POST} route[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/chats/:id/members/:userId, DELETE} route[39m[38;5;3m +1ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mMessagesController {/api/chats/:chatId/messages}:[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/chats/:chatId/messages, POST} route[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/chats/:chatId/messages, GET} route[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/chats/:chatId/messages/:id, PATCH} route[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/chats/:chatId/messages/:id, DELETE} route[39m[38;5;3m +0ms[39m
+server:dev: [32m[Nest] 8320  - [39m13.07.2026, 11:38:48 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+server:dev: Server running on http://localhost:3001
+server:dev: User connected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: 3toNz5mWV8RCDvWDAAAB)
+server:dev: User connected: 21ebd0b8-e4ba-4b1b-b964-ef136145961e (socket: v8y-PcpnzhRYqvoBAAAD)
+server:dev: User disconnected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: 3toNz5mWV8RCDvWDAAAB)
+server:dev: User disconnected: 21ebd0b8-e4ba-4b1b-b964-ef136145961e (socket: v8y-PcpnzhRYqvoBAAAD)
+server:dev: User connected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: R4IHl4MAUTnexpQxAAAF)
+server:dev: User connected: 21ebd0b8-e4ba-4b1b-b964-ef136145961e (socket: Gn08DbIeeL_CgVoPAAAH)
+server:dev: User disconnected: 21ebd0b8-e4ba-4b1b-b964-ef136145961e (socket: Gn08DbIeeL_CgVoPAAAH)
+server:dev: User connected: 21ebd0b8-e4ba-4b1b-b964-ef136145961e (socket: bIX04wclYRYWtoWtAAAJ)
+server:dev: User disconnected: 21ebd0b8-e4ba-4b1b-b964-ef136145961e (socket: bIX04wclYRYWtoWtAAAJ)
+server:dev: User connected: 21ebd0b8-e4ba-4b1b-b964-ef136145961e (socket: Lidtpb1ChRINJcEbAAAL)
+server:dev: User disconnected: 21ebd0b8-e4ba-4b1b-b964-ef136145961e (socket: Lidtpb1ChRINJcEbAAAL)
+server:dev: User connected: 21ebd0b8-e4ba-4b1b-b964-ef136145961e (socket: Sk5R9DQ1aJCVgNP2AAAN)
+server:dev: User connected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: nTR8uX4YMRedVIxhAAAP)
+server:dev: User disconnected: 21ebd0b8-e4ba-4b1b-b964-ef136145961e (socket: Sk5R9DQ1aJCVgNP2AAAN)
+server:dev: User disconnected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: nTR8uX4YMRedVIxhAAAP)
+server:dev: User connected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: ivE6yqPSXBNkfyb6AAAR)
+server:dev: User disconnected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: ivE6yqPSXBNkfyb6AAAR)
+server:dev: User connected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: vOqdjIN2LERz5JcwAAAT)
+server:dev: User disconnected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: vOqdjIN2LERz5JcwAAAT)
+server:dev: User connected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: Oc5GQIHQExVEbg9yAAAV)
+server:dev: User disconnected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: Oc5GQIHQExVEbg9yAAAV)
+server:dev: User connected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: ftp_IkDXizcu58I-AAAX)
+server:dev: User connected: 4a8da75e-2c51-443b-940d-808bf2dfecc5 (socket: dY-fvG2E28QR8wWhAAAZ)
+server:dev: User disconnected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: ftp_IkDXizcu58I-AAAX)
+server:dev: User connected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: BQL3yQOZFz6Y3yKTAAAb)
+server:dev: User disconnected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: BQL3yQOZFz6Y3yKTAAAb)
+server:dev: User connected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: ypiOlAsYczWNkpgRAAAd)
+server:dev: User disconnected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: ypiOlAsYczWNkpgRAAAd)
+server:dev: User connected: d196750c-bd94-46d1-b652-6f397c81d8b4 (socket: JhB3mX4i5EobYIsXAAAf)
+server:dev: User disconnected: 4a8da75e-2c51-443b-940d-808bf2dfecc5 (socket: dY-fvG2E28QR8wWhAAAZ)
